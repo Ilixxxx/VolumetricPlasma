@@ -24,7 +24,7 @@ Everything can be managed directly in-game from the mod's control panel in the f
 
 ## Notes
 
-This is an early release and still actively being tuned. If you run into visual glitches, performance issues, or have feedback on specific camera angles or atmospheres, feel free to open an issue with screenshots and your `KSP.log`.
+This is an early release and still actively being tuned. If you run into visual glitches, performance issues, or have feedback on specific camera angles or atmospheres, feel free to contact me on discord (@Jxst_aviation).
 
 ## Screenshots
 
