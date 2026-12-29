@@ -1,0 +1,20 @@
+# Build outputs
+src/bin/
+src/obj/
+*.pdb
+release/
+
+# Compiled binaries (distributed in GitHub Releases)
+GameData/VolumetricPlasma/Plugins/*.dll
+GameData/VolumetricPlasma/Shaders/*.bundle
+GameData/VolumetricPlasma/PluginData/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
